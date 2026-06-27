@@ -1,0 +1,12 @@
+# Android-specific .gitignore
+*.apk
+*.aab
+local.properties
+.gradle/
+captures/
+.idea/
+*.iml
+build/
+*.class
+*.log
+

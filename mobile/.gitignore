@@ -1,0 +1,22 @@
+# Java/Kotlin
+*.class
+*.log
+target/
+build/
+
+# Android
+*.apk
+*.aab
+local.properties
+.gradle/
+captures/
+.idea/
+*.iml
+
+# Spring Boot
+application-local.properties
+*.env
+
+# Sistema
+.DS_Store
+
